@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeuraNews | AI News Aggregator</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="app-container">
+
+    <aside class="sidebar">
+        <div class="logo">
+            <span class="logo-icon">✦</span>
+            <span>Neura<span class="accent">News</span></span>
+        </div>
+
+        <p class="menu-label">MENU</p>
+
+        <nav>
+            <a href="#" class="nav-link active">▦ <span>Dashboard</span></a>
+            <a href="#latest" class="nav-link">◷ <span>Latest News</span></a>
+            <a href="#trending" class="nav-link">↗ <span>Trending</span></a>
+        </nav>
+
+        <p class="menu-label category-label">CATEGORIES</p>
+
+        <nav>
+            <a href="#" class="nav-link category">✦ <span>Artificial Intelligence</span></a>
+            <a href="#" class="nav-link category">⌘ <span>Technology</span></a>
+            <a href="#" class="nav-link category">◈ <span>Machine Learning</span></a>
+            <a href="#" class="nav-link category">◎ <span>Startups</span></a>
+            <a href="#" class="nav-link category">◇ <span>Research</span></a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="profile-avatar">NN</div>
+            <div>
+                <strong>News Reader</strong>
+                <small>Free Account</small>
+            </div>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <p class="date-text">YOUR DAILY INTELLIGENCE</p>
+                <h1>Discover what's <span class="accent">happening.</span></h1>
+            </div>
+
+            <div class="top-actions">
+                <span class="live-indicator">● LIVE UPDATES</span>
+                <div class="user-avatar">N</div>
+            </div>
+        </header>
+
+        <section class="welcome-section">
+            <div>
+                <span class="eyebrow">✦ YOUR AI-POWERED NEWS HUB</span>
+                <h2>Stay informed.<br>Stay <span class="gradient-text">ahead.</span></h2>
+                <p>All the latest technology and AI news, gathered in one place and simplified with AI.</p>
+            </div>
+
+            <div class="hero-symbol">✦</div>
+        </section>
+
+        <section class="stats">
+            <div class="stat-card">
+                <span>📰</span>
+                <p>News Articles</p>
+                <h3>Latest Updates</h3>
+            </div>
+
+            <div class="stat-card">
+                <span>✦</span>
+                <p>AI Summaries</p>
+                <h3>Smart Insights</h3>
+            </div>
+
+            <div class="stat-card">
+                <span>◉</span>
+                <p>News Categories</p>
+                <h3>Explore Topics</h3>
+            </div>
+        </section>
+
+        <section class="news-section" id="latest">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">CURATED FOR YOU</p>
+                    <h2>Latest News</h2>
+                </div>
+
+                <input type="text" id="searchInput" placeholder="Search articles...">
+            </div>
+
+            <div class="filter-bar">
+                <button class="filter-btn active" data-category="All">All News</button>
+                <button class="filter-btn" data-category="AI">AI</button>
+                <button class="filter-btn" data-category="Technology">Technology</button>
+                <button class="filter-btn" data-category="Research">Research</button>
+            </div>
+
+            <div id="newsContainer" class="news-grid">
+                <div class="loading-message">
+                    <span>✦</span>
+                    <p>Preparing your news feed...</p>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>© 2026 NeuraNews. Powered by Artificial Intelligence.</p>
+        </footer>
+
+    </main>
+</div>
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
